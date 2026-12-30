@@ -1,30 +1,36 @@
-![AI for Education · East China Normal University](https://raw.githubusercontent.com/Kiana12138/Kiana12138/main/banner.svg)
+![小牛夜读室 · A little calculus, a little soup.](https://raw.githubusercontent.com/Kiana12138/Kiana12138/main/night.png)
 
-# 朱晓东 · Xiaodong Zhu
+<h2 align="center">嗨，我是朱晓东 · Xiaodong Zhu</h2>
 
-**华东师范大学 · East China Normal University**  
-[zhu20021005@qq.com](mailto:zhu20021005@qq.com)
+<p align="center">
+  在华东师范大学琢磨 AI 怎么帮人学得更明白。<br>
+  Exploring AI for Education at East China Normal University.<br><br>
+  <a href="mailto:zhu20021005@qq.com">✉ zhu20021005@qq.com</a>
+</p>
 
-我关注人工智能在教育中的应用（AI4Edu），尤其是 AI 如何支持教师教学和学生学习。
+<details>
+<summary>🥕 猜猜「牛炖菜布尼兹」这锅汤里放了什么？ · What's in the pot?</summary>
 
-My research interest is AI for Education (AI4Edu), with a focus on how AI can support teachers and learners.
+一勺牛顿，半颗莱布尼兹，小火慢炖。出锅前撒一点 **+ C**。
 
-## 论文发表 · Publications
+*A spoonful of Newton, half a Leibniz, and a pinch of **+ C**. Never forget the constant.*
 
-*待更新 · To be added*
+</details>
 
-<!-- 发表后，删除上面的占位文字，将以下模板复制到注释外。每篇论文复制一份，按需删减链接。
+### 📚 窗边书架 · The Bookshelf
+
+**论文 · Papers**  
+给第一篇论文留了个靠窗的位置。 *A window seat for my first paper.*
+
+<!-- 用下列模板替换上一行，删除不需要的链接。
 - **[论文标题](论文网址)**  
-  作者列表 · 会议或期刊名称 · 年份  
-  [PDF](全文网址) · [Code](代码仓库网址)
+  作者 · 会议或期刊 · 年份 · [PDF](全文网址) · [Code](仓库网址)
 -->
 
-## 开源项目 · Open Source Projects
+**开源项目 · Open Source**  
+这一格等第一个项目搬进来。 *Room for my first open-source project.*
 
-*待更新 · To be added*
-
-<!-- 公开项目后，删除上面的占位文字，将以下模板复制到注释外。每个项目复制一份，按需删减链接。
+<!-- 用下列模板替换上一行，删除不需要的链接。
 - **[项目名称](仓库网址)**  
-  一句话介绍项目的用途。  
-  技术栈 · [Demo](演示网址) · [Docs](文档网址)
+  一句话介绍项目用途 · [Demo](演示网址) · [Docs](文档网址)
 -->
