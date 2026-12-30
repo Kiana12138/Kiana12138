@@ -1,36 +1,34 @@
-![小牛夜读室 · A little calculus, a little soup.](https://raw.githubusercontent.com/Kiana12138/Kiana12138/main/night.png)
+![hi~~~ 纸飞机飞过三叶草](https://raw.githubusercontent.com/Kiana12138/Kiana12138/main/hello.png)
 
-<h2 align="center">嗨，我是朱晓东 · Xiaodong Zhu</h2>
+![朱晓东 · Xiaodong Zhu](https://raw.githubusercontent.com/Kiana12138/Kiana12138/main/name.svg)
 
-<p align="center">
-  在华东师范大学琢磨 AI 怎么帮人学得更明白。<br>
-  Exploring AI for Education at East China Normal University.<br><br>
-  <a href="mailto:zhu20021005@qq.com">✉ zhu20021005@qq.com</a>
-</p>
+![华东师范大学 · East China Normal University](https://raw.githubusercontent.com/Kiana12138/Kiana12138/main/uni.svg)<br>
+![人工智能与教育 · AI for Education (AI4Edu)](https://raw.githubusercontent.com/Kiana12138/Kiana12138/main/ai.svg)
+
+[zhu20021005@qq.com](mailto:zhu20021005@qq.com)
+
+---
 
 <details>
-<summary>🥕 猜猜「牛炖菜布尼兹」这锅汤里放了什么？ · What's in the pot?</summary>
+<summary><img src="https://raw.githubusercontent.com/Kiana12138/Kiana12138/main/papers.svg" align="absmiddle" alt="论文 · Publications"></summary>
 
-一勺牛顿，半颗莱布尼兹，小火慢炖。出锅前撒一点 **+ C**。
+暂无论文 · No publications yet.
 
-*A spoonful of Newton, half a Leibniz, and a pinch of **+ C**. Never forget the constant.*
-
-</details>
-
-### 📚 窗边书架 · The Bookshelf
-
-**论文 · Papers**  
-给第一篇论文留了个靠窗的位置。 *A window seat for my first paper.*
-
-<!-- 用下列模板替换上一行，删除不需要的链接。
+<!-- 用下列模板替换上面的占位行。
 - **[论文标题](论文网址)**  
   作者 · 会议或期刊 · 年份 · [PDF](全文网址) · [Code](仓库网址)
 -->
+</details>
 
-**开源项目 · Open Source**  
-这一格等第一个项目搬进来。 *Room for my first open-source project.*
+<details>
+<summary><img src="https://raw.githubusercontent.com/Kiana12138/Kiana12138/main/code.svg" align="absmiddle" alt="开源项目 · Open Source"></summary>
 
-<!-- 用下列模板替换上一行，删除不需要的链接。
+暂无公开项目 · No public projects yet.
+
+<!-- 用下列模板替换上面的占位行。
 - **[项目名称](仓库网址)**  
-  一句话介绍项目用途 · [Demo](演示网址) · [Docs](文档网址)
+  项目简介 · [Demo](演示网址) · [Docs](文档网址)
 -->
+</details>
+
+<!-- Lettering: Xiaolai (lxgw/kose-font) and Kalam (Indian Type Foundry). -->
